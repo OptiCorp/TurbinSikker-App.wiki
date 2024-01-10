@@ -1,6 +1,11 @@
-# Images taken of the app 
+# Screenshots taken of the different roles used in the app 
 
-* Link to Leader
-* Link to Inspector
+## Leader
+**see more screenshots here**
 
-![overview-both roles](https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/49565b65-2693-445e-bb76-78de0148cf3a)
+![Overview-Leader](https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/384085e0-ea3f-4d19-b72c-80a823f84d6d)
+
+
+## Inspector
+**see more screenshots here**
+![overview-Inspector](https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/5589f62a-2942-43d4-b13f-908bcecedf4c)
