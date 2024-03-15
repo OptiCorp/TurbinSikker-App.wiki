@@ -34,5 +34,37 @@
 
 ## Inspector
 
-**see more screenshots here**
 ![overview-Inspector](https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/5589f62a-2942-43d4-b13f-908bcecedf4c)
+
+-------------------------------
+
+
+* main dashboard
+<div style="display: flex; flex-direction: row; " >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/46365d49-743e-492e-a632-b8bc5e87eedc" width="auto" height="600"  >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/ed8e7a45-df6c-471c-a925-b45df263c2e2" width="auto" height="600"  >
+
+
+
+</div>
+
+
+##  Checklists
+
+<div style="display: flex; flex-direction: row;align: center; " >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/d52f8645-7925-48b0-8362-cd0a36718281" width="auto"  height="auto"   >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/338775b5-8955-4d52-8ba9-d6a0ebf97ba8"  width="auto" height="auto"   >
+</div>
+
+-----------------------
+
+
+
+## Punches
+
+<div style="display: flex; flex-direction: row;align: center; " >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/3863b026-f83d-4807-9204-fc35c435eda8"  width="300px" height="auto"   >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/e20b1c44-44b6-4cda-ac06-36a2a2d09684" width="300px"  height="auto"   >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/7d70ee3f-6c96-49ab-833d-31eb2b0b91be" width="300px" height="auto"   >
+</div>
+
