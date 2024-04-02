@@ -17,12 +17,8 @@
 -----------------------
 ##  approve and edit Checklist
 
-<table style="min-width:400px ; height:100% ">
-  <tr>
-    <td>Approve checklist</td>
-     <td>Edit checklist</td>
-     <td>add checklist task</td>
-  </tr>
+<table style="max-width:800px ; height:100% ">
+
   <tr >
     <td  ><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/b9c17972-b1fc-4c3d-917f-f06bd4ea8173"  width="400" height="100%" style="min-width:400px ; height:100% "></td>
     <td ><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/bbfb27fa-5516-4073-90ef-a0b9f860a775" width="400" height="100%" style="min-width:400px ; height:100%  " ></td>
