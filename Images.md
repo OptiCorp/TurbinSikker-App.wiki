@@ -15,20 +15,6 @@
 </div>
 
 -----------------------
-##  approve and edit Checklist
-
-
-
-
-<div style="display: flex; flex-direction: row; " >
-
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/b9c17972-b1fc-4c3d-917f-f06bd4ea8173" width="300px"  height="100%" >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/bbfb27fa-5516-4073-90ef-a0b9f860a775" width="300px" height="100%"  >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/fc101e67-be42-4671-91c0-80b43bed6240"width="300px" height="100%" >
-
-</div>
-
-
 
 ##  approve and edit Checklist
 <div style="display: flex; flex-direction: row; " >
