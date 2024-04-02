@@ -27,7 +27,7 @@
 
 
 ##  Tasks
-<div style="display: flex; flex-direction: row;align: center; " >
+<div style="display: flex; flex-direction: row; " >
 <img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/f6c928a2-3318-4032-b168-cc888adcd9d5"  width="400px" height="100%"   >
 <img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/ad3192b9-c868-4654-a5ef-293ea74754db" width="400px"  height="100%"   >
 <img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/fd1622aa-1b95-4369-b4a3-c20b8f241fe2" width="400px" height="100%"   >
