@@ -16,7 +16,7 @@
 
 -----------------------
 ##  approve and edit Checklist
-
+<div style="display: flex; flex-direction: row;align: center; " >
 <table width="100%">
   <tr>
     <td>Approve checklist</td>
@@ -29,7 +29,7 @@
     <td width="50%"><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/fc101e67-be42-4671-91c0-80b43bed6240" ></td>
   </tr>
  </table>
-
+</div>
 
 ##  approve and edit Checklist
 <div style="display: flex; flex-direction: row;align: center; " >
