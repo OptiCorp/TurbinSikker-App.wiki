@@ -74,12 +74,11 @@
 -------------------------------
 
 
-
 * main dashboard
 <div style="display: flex; flex-direction: row; " >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/46365d49-743e-492e-a632-b8bc5e87eedc" width="auto" height="600"  >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/ed8e7a45-df6c-471c-a925-b45df263c2e2" width="auto" height="600"  >
-<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/4137cede-9307-435a-a897-78f2e7a51cdc" width="auto" height="600"  >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/d26b9213-3671-4c15-9ddb-050895456df3" width="400px" height="100%"  >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/ed8e7a45-df6c-471c-a925-b45df263c2e2" width="400px"  height="100%" >
+<img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/4137cede-9307-435a-a897-78f2e7a51cdc" width="400px"  height="100%" >
 
 
 </div>
