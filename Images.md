@@ -17,7 +17,7 @@
 -----------------------
 ##  approve and edit Checklist
 
-<table width="100%">
+<table style="min-width:400px ; height:100% ">
   <tr>
     <td>Approve checklist</td>
      <td>Edit checklist</td>
