@@ -23,7 +23,7 @@
      <td>Edit checklist</td>
      <td>add checklist task</td>
   </tr>
-  <tr>
+  <tr width="400" height="100%">
     <td width="400" height="100%" ><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/b9c17972-b1fc-4c3d-917f-f06bd4ea8173"  width="400" height="100%" ></td>
     <td width="400" height="100%"><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/bbfb27fa-5516-4073-90ef-a0b9f860a775" width="400" height="100%"  ></td>
     <td width="400" height="100%"><img src="https://github.com/OptiCorp/TurbinSikker-App/assets/112854862/fc101e67-be42-4671-91c0-80b43bed6240" width="400" height="100%"  ></td>
